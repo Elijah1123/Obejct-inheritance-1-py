@@ -1,0 +1,1 @@
+# Obejct-inheritance-1-py
